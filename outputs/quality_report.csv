@@ -1,0 +1,7 @@
+check,flagged_rows,percent_of_input
+missing_key,0,0.0
+missing_measurement,2569,0.6109684170471842
+duplicate_key,96,0.0228310502283105
+negative_wind,0,0.0
+off_grid,0,0.0
+negative_power_review,77431,18.414906773211566
