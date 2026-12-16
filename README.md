@@ -103,4 +103,15 @@ excluded from this repository.
 
 ## Project authorship
 
-Starter scaffold generated with AI assistance; review, run, adapt and document your own contributions before publishing.
+Development and Analytical Approach
+
+Developed as an independent applied data analytics project focused on wind energy operational data, automated quality screening and reproducible analytical workflows.
+
+The project draws on my background in quantitative research, experimental data analysis, statistical modelling and cloud engineering.
+
+Particular attention was given to data integrity, temporal consistency, transparent quality criteria, automated testing and reproducibility.
+
+AI-assisted development tools supported initial code scaffolding. The implementation was subsequently reviewed, adapted, tested and executed locally on real operational SCADA data, with documented methodology, results and limitations.
+
+Douglas Norberto, PhD
+Berlin, Germany — December 2026
