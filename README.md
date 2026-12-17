@@ -101,6 +101,17 @@ SHA-256: `9be32aabe7e6b911f58ad3a9f292aed1e5b48cdc603b35d3feccb94f4c043cf4`
 The raw dataset and full flagged-record table are
 excluded from this repository.
 
+## Technical References and Documentation
+
+The implementation draws extensively on official Python documentation and the technical documentation of its scientific computing libraries, particularly for data processing, temporal harmonisation, statistical analysis, visualisation and automated testing.
+
+- [Python 3.14 Documentation](https://docs.python.org/3.14/)
+- [Pandas Documentation](https://pandas.pydata.org/docs/)
+- [NumPy Documentation](https://numpy.org/doc/)
+- [Matplotlib Documentation](https://matplotlib.org/stable/)
+- [pytest Documentation](https://docs.pytest.org/)
+- [OpenOA Documentation](https://openoa.readthedocs.io/)
+
 ## Project authorship
 
 Development and Analytical Approach
@@ -111,7 +122,9 @@ The project draws on my background in quantitative research, experimental data a
 
 Particular attention was given to data integrity, temporal consistency, transparent quality criteria, automated testing and reproducibility.
 
-AI-assisted development tools supported initial code scaffolding. The implementation was subsequently reviewed, adapted, tested and executed locally on real operational SCADA data, with documented methodology, results and limitations.
+AI-assisted development tools supported initial code scaffolding. 
+
+The implementation was subsequently reviewed, adapted, tested and executed locally on real operational SCADA data, with documented methodology, results and limitations.
 
 Douglas Norberto, PhD
 Berlin, Germany — December 2026
