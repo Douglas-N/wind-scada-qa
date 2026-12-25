@@ -270,9 +270,9 @@ These applications remain future research objectives.
 
 Douglas Ricardo Norberto
 
-PhD in Biochemistry | Scientific Computing | Data Analytics & AI
+PhD in Biochemistry | Scientific Computing | Quantitative Data Analytics & AI
 
-Developed with AI-assisted coding and documentation,
+Developed with initial AI coding scaffolding and assistence, documentation,
 hands-on local execution and experimental evaluation.
 
 Version 0.1 — December 2026.
