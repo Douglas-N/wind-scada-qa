@@ -124,6 +124,30 @@ The integration of literature-derived information with
 SCADA-based predictive modelling is a future research
 objective, not a demonstrated capability of the prototype.
 
+## Technical References and Documentation
+
+The implementation draws extensively on official Python documentation and the technical documentation of its scientific computing libraries, particularly for data processing, temporal harmonisation, statistical analysis, visualisation and automated testing.
+
+- [Python 3.14 Documentation](https://docs.python.org/3.14/)
+- [Pandas Documentation](https://pandas.pydata.org/docs/)
+- [NumPy Documentation](https://numpy.org/doc/)
+- [Matplotlib Documentation](https://matplotlib.org/stable/)
+- [pytest Documentation](https://docs.pytest.org/)
+- [OpenOA Documentation](https://openoa.readthedocs.io/)
+
 ## Project authorship
 
-Starter scaffold generated with AI assistance; review, run, adapt and document your own contributions before publishing.
+Development and Analytical Approach
+
+Developed as an independent applied data analytics project focused on wind energy operational data, automated quality screening and reproducible analytical workflows.
+
+The project draws on my background in quantitative research, experimental data analysis, statistical modelling and cloud engineering.
+
+Particular attention was given to data integrity, temporal consistency, transparent quality criteria, automated testing and reproducibility.
+
+AI-assisted development tools supported initial code scaffolding. 
+
+The implementation was subsequently reviewed, adapted, tested and executed locally on real operational SCADA data, with documented methodology, results and limitations.
+
+Douglas Norberto, PhD
+Berlin, Germany — December 2026
