@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+.env.*
+*.pyc
+
+# Publish only curated scientific benchmark data
+!data/
+data/*
+!data/corpus.json
+!data/benchmark.json
+!data/review_template.csv

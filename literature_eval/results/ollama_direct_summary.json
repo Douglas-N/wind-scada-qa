@@ -1,0 +1,76 @@
+{
+  "method": "ollama_direct",
+  "backend": "ollama_local",
+  "model_requested": "ministral-3:8b",
+  "models_returned": [
+    "ministral-3:8b"
+  ],
+  "top_k": null,
+  "n": 30,
+  "runtime_seconds": 233.5,
+  "corpus_sha256": "d5cd700e36b1f0f8aeb731737c0b39a4b144414ac66c38fd3c99478711082023",
+  "benchmark_sha256": "977ad9865113ceca3d5e9d8306886a5a0e959bf5c6c6fa6dc670f9630d02a3fb",
+  "harness_sha256": "5674ca6fcd0823de9f976a1b530c2df5541c179de4af57e9cfb4fd58cada49ea",
+  "adapter_sha256": "9678b0e1ab0732690cfb80d4721d0180d109b3189c3119637b461ac40f9d42df",
+  "runner_sha256": "7a5b5b1f23d38c65139bba1fd943e2cb3f838ecaa255093d6e27a9e33090390f",
+  "metrics": {
+    "entity": {
+      "passed": 19,
+      "n": 30,
+      "rate": 0.6333333333333333
+    },
+    "parameter": {
+      "passed": 30,
+      "n": 30,
+      "rate": 1.0
+    },
+    "status": {
+      "passed": 29,
+      "n": 30,
+      "rate": 0.9666666666666667
+    },
+    "numeric": {
+      "passed": 25,
+      "n": 25,
+      "rate": 1.0
+    },
+    "compatible_unit": {
+      "passed": 25,
+      "n": 25,
+      "rate": 1.0
+    },
+    "requested_unit": {
+      "passed": 25,
+      "n": 25,
+      "rate": 1.0
+    },
+    "evidence": {
+      "passed": 7,
+      "n": 25,
+      "rate": 0.28
+    },
+    "clean_abstention": {
+      "passed": 4,
+      "n": 5,
+      "rate": 0.8
+    },
+    "retrieval_hit": {
+      "passed": 25,
+      "n": 25,
+      "rate": 1.0
+    },
+    "strict_pass": {
+      "passed": 9,
+      "n": 30,
+      "rate": 0.3
+    }
+  },
+  "execution_errors": 0,
+  "annotation_status": "draft_needs_human_review",
+  "error_counts": {
+    "entity": 11,
+    "evidence": 18,
+    "status": 1,
+    "clean_abstention": 1
+  }
+}

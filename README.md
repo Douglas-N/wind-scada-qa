@@ -101,6 +101,29 @@ SHA-256: `9be32aabe7e6b911f58ad3a9f292aed1e5b48cdc603b35d3feccb94f4c043cf4`
 The raw dataset and full flagged-record table are
 excluded from this repository.
 
+## Phase 2 — WindLit-QA
+
+[**LLM-Assisted Scientific Information Extraction and Data Quality Evaluation**](literature_eval/README.md)
+
+A scientific AI evaluation prototype extending the operational
+SCADA analysis with literature-derived physical parameters.
+
+- 30 preliminary scientific benchmark cases.
+- Local Ministral 3 8B inference using Ollama.
+- Comparative evaluation of rule-based extraction, direct
+  LLM inference and retrieval-augmented generation.
+- Numerical accuracy, evidence fidelity, unit validation
+  and systematic failure mode analysis.
+
+RAG improved the LLM strict-pass rate from 30% to 70%
+in this exploratory benchmark.
+
+[Explore the methodology, results and reproducible code.](literature_eval/README.md)
+
+The integration of literature-derived information with
+SCADA-based predictive modelling is a future research
+objective, not a demonstrated capability of the prototype.
+
 ## Project authorship
 
 Starter scaffold generated with AI assistance; review, run, adapt and document your own contributions before publishing.

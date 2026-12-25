@@ -1,0 +1,58 @@
+[
+  {
+    "id": "n5_geometry",
+    "entity": "NREL 5-MW",
+    "source": "NREL report 45891",
+    "locator": "Table 1, PDF page 41",
+    "url": "https://www.nrel.gov/docs/fy10osti/45891.pdf#page=41",
+    "text": "NREL 5-MW reference turbine: rated power is 5 MW; rotor diameter is 126 m; hub height is 90 m. The rotor has 3 blades, each 61.5 m long."
+  },
+  {
+    "id": "n5_operation",
+    "entity": "NREL 5-MW",
+    "source": "NREL report 45891",
+    "locator": "Table 1, PDF page 41",
+    "url": "https://www.nrel.gov/docs/fy10osti/45891.pdf#page=41",
+    "text": "NREL 5-MW reference turbine \u2014 wind-speed thresholds (m/s): cut-in 3, rated 11.4, cut-out 25. Rated rotor speed is 12.1 rpm."
+  },
+  {
+    "id": "i15_geometry",
+    "entity": "IEA 15-MW",
+    "source": "IEA Wind Task 49 (2024), NREL/TP-5000-89709",
+    "locator": "Table 4, report page 14, PDF page 27",
+    "url": "https://www.nrel.gov/docs/fy24osti/89709.pdf#page=27",
+    "text": "The IEA 15-MW offshore reference turbine has a rated power of 15 MW, a rotor diameter of 240 m and hub height of 150 m. It uses direct drive."
+  },
+  {
+    "id": "i15_operation",
+    "entity": "IEA 15-MW",
+    "source": "IEA Wind Task 49 (2024), NREL/TP-5000-89709",
+    "locator": "Table 4, report page 14, PDF page 27",
+    "url": "https://www.nrel.gov/docs/fy24osti/89709.pdf#page=27",
+    "text": "IEA 15-MW reference turbine: cut-in wind speed is 3 m/s; rated wind speed is 10.59 m/s; cut-out wind speed is 25 m/s. Maximum rotor speed is 7.56 rpm."
+  },
+  {
+    "id": "i34_abstract",
+    "entity": "IEA 3.4-MW",
+    "source": "Bortolotti et al. (2019), NREL/TP-5000-73492",
+    "locator": "Abstract, PDF page 3",
+    "url": "https://www.nrel.gov/docs/fy19osti/73492.pdf#page=3",
+    "text": "The IEA 3.4-MW land-based reference design has a rotor diameter of 130 m and a hub height of 110 m. Its nominal design designation is rounded."
+  },
+  {
+    "id": "i34_power",
+    "entity": "IEA 3.4-MW",
+    "source": "Bortolotti et al. (2019), NREL/TP-5000-73492",
+    "locator": "Section 4, PDF page 21",
+    "url": "https://www.nrel.gov/docs/fy19osti/73492.pdf#page=21",
+    "text": "The IEA 3.4-MW reference turbine has rated electrical power of 3.37 MW and rated aerodynamic power of 3.6 MW."
+  },
+  {
+    "id": "i10_abstract",
+    "entity": "IEA 10-MW",
+    "source": "Bortolotti et al. (2019), NREL/TP-5000-73492",
+    "locator": "Abstract, PDF page 3",
+    "url": "https://www.nrel.gov/docs/fy19osti/73492.pdf#page=3",
+    "text": "The IEA 10-MW offshore reference design is electrically rated at 10 MW. Its rotor spans a diameter of 198 m and its hub height is 119 m. A direct-drive generator is used."
+  }
+]

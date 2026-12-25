@@ -1,0 +1,11 @@
+{
+  "method": "lexical retrieval only; no LLM",
+  "top_k": 2,
+  "hits": 25,
+  "n": 25,
+  "misses": [],
+  "corpus_sha256": "d5cd700e36b1f0f8aeb731737c0b39a4b144414ac66c38fd3c99478711082023",
+  "benchmark_sha256": "977ad9865113ceca3d5e9d8306886a5a0e959bf5c6c6fa6dc670f9630d02a3fb",
+  "harness_sha256": "5674ca6fcd0823de9f976a1b530c2df5541c179de4af57e9cfb4fd58cada49ea",
+  "annotation_status": "draft_needs_human_review"
+}

@@ -1,0 +1,72 @@
+{
+  "method": "baseline",
+  "model_requested": null,
+  "models_returned": [],
+  "top_k": null,
+  "n": 30,
+  "runtime_seconds": 0.0014,
+  "corpus_sha256": "d5cd700e36b1f0f8aeb731737c0b39a4b144414ac66c38fd3c99478711082023",
+  "benchmark_sha256": "977ad9865113ceca3d5e9d8306886a5a0e959bf5c6c6fa6dc670f9630d02a3fb",
+  "harness_sha256": "5674ca6fcd0823de9f976a1b530c2df5541c179de4af57e9cfb4fd58cada49ea",
+  "metrics": {
+    "entity": {
+      "passed": 30,
+      "n": 30,
+      "rate": 1.0
+    },
+    "parameter": {
+      "passed": 30,
+      "n": 30,
+      "rate": 1.0
+    },
+    "status": {
+      "passed": 25,
+      "n": 30,
+      "rate": 0.8333333333333334
+    },
+    "numeric": {
+      "passed": 20,
+      "n": 25,
+      "rate": 0.8
+    },
+    "compatible_unit": {
+      "passed": 20,
+      "n": 25,
+      "rate": 0.8
+    },
+    "requested_unit": {
+      "passed": 20,
+      "n": 25,
+      "rate": 0.8
+    },
+    "evidence": {
+      "passed": 20,
+      "n": 25,
+      "rate": 0.8
+    },
+    "clean_abstention": {
+      "passed": 5,
+      "n": 5,
+      "rate": 1.0
+    },
+    "retrieval_hit": {
+      "passed": 25,
+      "n": 25,
+      "rate": 1.0
+    },
+    "strict_pass": {
+      "passed": 25,
+      "n": 30,
+      "rate": 0.8333333333333334
+    }
+  },
+  "execution_errors": 0,
+  "annotation_status": "draft_needs_human_review",
+  "error_counts": {
+    "status": 5,
+    "numeric": 5,
+    "compatible_unit": 5,
+    "requested_unit": 5,
+    "evidence": 5
+  }
+}
